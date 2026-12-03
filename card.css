@@ -107,7 +107,8 @@ h1 {
   position: absolute;
   top: -40px;
   animation: fall linear infinite;
-  opacity: 0.85;
+  color: purple;
+  opacity: 1;
 }
 @keyframes fall {
   to { transform: translate(var(--drift), 110vh) rotate(360deg); }
